@@ -1,0 +1,25 @@
+{
+  "indexVersion": 1,
+  "name": "ALONE 插件市场",
+  "description": "new-api-rust 社区插件索引，经 jsDelivr CDN 分发，国内直连可达",
+  "plugins": [
+    {
+      "key": "content-guard",
+      "name": "内容护栏",
+      "description": "请求体敏感词自动脱敏：命中关键词的对话文本在转发上游前被替换为 ███，内置关键词管理页、命中审计与统计看板",
+      "author": { "login": "alone8199", "url": "https://github.com/alone8199" },
+      "repo": "alone8199/new-api-plugins-market",
+      "website": "https://github.com/alone8199/new-api-rust",
+      "latest": "1.0.0",
+      "recommended": true,
+      "sortPriority": 100,
+      "task": true,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "plugins/content-guard/"
+        }
+      ]
+    }
+  ]
+}
